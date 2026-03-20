@@ -1,0 +1,40 @@
+{
+  "name": "openclaw-promote",
+  "version": "0.1.0",
+  "description": "OpenClaw plugin to publish promotional content across multiple channels — Medium, Dev.to, Reddit, Hacker News, Twitter/X, Bluesky, Mastodon, LinkedIn, Hashnode, and Product Hunt",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "skills",
+    "openclaw.plugin.json"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "openclaw": {
+    "extensions": [
+      "./dist/index.js"
+    ]
+  },
+  "keywords": [
+    "openclaw",
+    "promote",
+    "marketing",
+    "content-distribution",
+    "publishing"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@sinclair/typebox": "^0.34.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "openclaw": "^2026.3.13",
+    "tsup": "^8.0.0",
+    "typescript": "^5.5.0"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "promote",
+  "name": "Promote",
+  "description": "Publish promotional content across multiple channels",
+  "enabledByDefault": false,
+  "skills": ["./skills/promote"],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "medium": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "token": { "type": "string", "description": "Medium integration token" }
+        },
+        "required": ["token"]
+      },
+      "devto": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "apiKey": { "type": "string", "description": "Dev.to API key" }
+        },
+        "required": ["apiKey"]
+      },
+      "hashnode": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "token": { "type": "string", "description": "Hashnode personal access token" },
+          "publicationId": { "type": "string", "description": "Hashnode publication ID" }
+        },
+        "required": ["token", "publicationId"]
+      },
+      "reddit": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "clientId": { "type": "string", "description": "Reddit app client ID" },
+          "clientSecret": { "type": "string", "description": "Reddit app client secret" },
+          "username": { "type": "string", "description": "Reddit username" },
+          "password": { "type": "string", "description": "Reddit password" }
+        },
+        "required": ["clientId", "clientSecret", "username", "password"]
+      },
+      "twitter": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "apiKey": { "type": "string", "description": "Twitter API key (consumer key)" },
+          "apiSecret": { "type": "string", "description": "Twitter API secret (consumer secret)" },
+          "accessToken": { "type": "string", "description": "Twitter user access token" },
+          "accessSecret": { "type": "string", "description": "Twitter user access token secret" }
+        },
+        "required": ["apiKey", "apiSecret", "accessToken", "accessSecret"]
+      },
+      "mastodon": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "instanceUrl": { "type": "string", "description": "Mastodon instance URL (e.g. https://mastodon.social)" },
+          "token": { "type": "string", "description": "Mastodon access token" }
+        },
+        "required": ["instanceUrl", "token"]
+      },
+      "linkedin": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "token": { "type": "string", "description": "LinkedIn OAuth2 access token" },
+          "personUrn": { "type": "string", "description": "LinkedIn person URN (e.g. urn:li:person:abc123)" }
+        },
+        "required": ["token", "personUrn"]
+      },
+      "bluesky": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "handle": { "type": "string", "description": "Bluesky handle (e.g. user.bsky.social)" },
+          "appPassword": { "type": "string", "description": "Bluesky app password" },
+          "serviceUrl": { "type": "string", "description": "AT Protocol service URL (default: https://bsky.social)" }
+        },
+        "required": ["handle", "appPassword"]
+      }
+    }
+  }
+}
