@@ -8,14 +8,7 @@
     "type": "object",
     "additionalProperties": false,
     "properties": {
-      "medium": {
-        "type": "object",
-        "additionalProperties": false,
-        "properties": {
-          "token": { "type": "string", "description": "Medium integration token" }
-        },
-        "required": ["token"]
-      },
+
       "devto": {
         "type": "object",
         "additionalProperties": false,
@@ -51,9 +44,9 @@
           "apiKey": { "type": "string", "description": "Twitter API key (consumer key)" },
           "apiSecret": { "type": "string", "description": "Twitter API secret (consumer secret)" },
           "accessToken": { "type": "string", "description": "Twitter user access token" },
-          "accessSecret": { "type": "string", "description": "Twitter user access token secret" }
+          "accessTokenSecret": { "type": "string", "description": "Twitter user access token secret" }
         },
-        "required": ["apiKey", "apiSecret", "accessToken", "accessSecret"]
+        "required": ["apiKey", "apiSecret", "accessToken", "accessTokenSecret"]
       },
       "mastodon": {
         "type": "object",
@@ -68,10 +61,10 @@
         "type": "object",
         "additionalProperties": false,
         "properties": {
-          "token": { "type": "string", "description": "LinkedIn OAuth2 access token" },
+          "accessToken": { "type": "string", "description": "LinkedIn OAuth2 access token" },
           "personUrn": { "type": "string", "description": "LinkedIn person URN (e.g. urn:li:person:abc123)" }
         },
-        "required": ["token", "personUrn"]
+        "required": ["accessToken", "personUrn"]
       },
       "bluesky": {
         "type": "object",
