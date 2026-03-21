@@ -11,6 +11,7 @@ import { createHackernewsTool } from './channels/hackernews.js';
 import { createProducthuntTool } from './channels/producthunt.js';
 import { createBlueskyTool } from './channels/bluesky.js';
 import { createPublishAllTool } from './channels/publish-all.js';
+import { createPromoteRepoTool } from './channels/promote-repo.js';
 
 const promotePlugin = {
   id: 'promote',
@@ -34,6 +35,7 @@ const promotePlugin = {
     api.registerTool(createProducthuntTool());
     api.registerTool(createBlueskyTool(config));
     api.registerTool(createPublishAllTool(config));
+    api.registerTool(createPromoteRepoTool(config));
   },
 };
 
