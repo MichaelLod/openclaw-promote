@@ -10,6 +10,7 @@ import { createLinkedinTool } from './channels/linkedin.js';
 import { createHackernewsTool } from './channels/hackernews.js';
 import { createProducthuntTool } from './channels/producthunt.js';
 import { createBlueskyTool } from './channels/bluesky.js';
+import { createPublishAllTool } from './channels/publish-all.js';
 
 const promotePlugin = {
   id: 'promote',
@@ -22,7 +23,7 @@ const promotePlugin = {
 
     // Always register all tools — each tool checks its own config
     // and returns a helpful message if not configured
-    api.registerTool(createMediumTool(config));
+    api.registerTool(createMediumTool());
     api.registerTool(createDevtoTool(config));
     api.registerTool(createHashnodeTool(config));
     api.registerTool(createRedditTool(config));
@@ -32,6 +33,7 @@ const promotePlugin = {
     api.registerTool(createHackernewsTool());
     api.registerTool(createProducthuntTool());
     api.registerTool(createBlueskyTool(config));
+    api.registerTool(createPublishAllTool(config));
   },
 };
 

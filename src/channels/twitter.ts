@@ -39,7 +39,7 @@ function buildOAuthHeader(
     percentEncode(sigParams.toString()),
   ].join('&');
 
-  const sigKey = `${percentEncode(cfg.apiSecret)}&${percentEncode(cfg.accessSecret)}`;
+  const sigKey = `${percentEncode(cfg.apiSecret)}&${percentEncode(cfg.accessTokenSecret)}`;
   const signature = createHmac('sha1', sigKey)
     .update(sigBase)
     .digest('base64');

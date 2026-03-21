@@ -27,6 +27,9 @@ export function createDevtoTool(config: PromoteConfig): ChannelTool {
           default: false,
         }),
       ),
+      canonicalUrl: Type.Optional(
+        Type.String({ description: 'Canonical URL for SEO (original source)' }),
+      ),
     }),
     async execute(_toolCallId, params) {
       const cfg = config.devto;
@@ -46,6 +49,7 @@ export function createDevtoTool(config: PromoteConfig): ChannelTool {
               tags: params.tags ?? [],
               series: params.series,
               published: params.published ?? false,
+              canonical_url: params.canonicalUrl,
             },
           }),
         });

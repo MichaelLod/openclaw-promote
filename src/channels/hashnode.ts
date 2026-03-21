@@ -19,6 +19,9 @@ export function createHashnodeTool(config: PromoteConfig): ChannelTool {
         }),
       ),
       subtitle: Type.Optional(Type.String({ description: 'Article subtitle' })),
+      canonicalUrl: Type.Optional(
+        Type.String({ description: 'Canonical URL for SEO (original source)' }),
+      ),
     }),
     async execute(_toolCallId, params) {
       const cfg = config.hashnode;
@@ -45,6 +48,7 @@ export function createHashnodeTool(config: PromoteConfig): ChannelTool {
               slug,
               name: slug,
             })),
+            originalArticleURL: params.canonicalUrl,
           },
         };
 

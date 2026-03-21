@@ -48,7 +48,7 @@ export function createLinkedinTool(config: PromoteConfig): ChannelTool {
         const res = await fetch('https://api.linkedin.com/rest/posts', {
           method: 'POST',
           headers: {
-            Authorization: `Bearer ${cfg.token}`,
+            Authorization: `Bearer ${cfg.accessToken}`,
             'Content-Type': 'application/json',
             'LinkedIn-Version': '202401',
             'X-Restli-Protocol-Version': '2.0.0',

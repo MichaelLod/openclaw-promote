@@ -32,10 +32,10 @@ export interface PromoteConfig {
     apiKey: string;
     apiSecret: string;
     accessToken: string;
-    accessSecret: string;
+    accessTokenSecret: string;
   };
   mastodon?: { instanceUrl: string; token: string };
-  linkedin?: { token: string; personUrn: string };
+  linkedin?: { accessToken: string; personUrn: string };
   bluesky?: {
     handle: string;
     appPassword: string;
